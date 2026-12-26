@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0D0D0D">
+  <meta name="description" content="Personal portfolio.">
+  <title>Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#home" id="skip-link">Portfolio</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <div class="nav-links" id="desktop-nav-links"></div>
+      <a class="button button-primary header-cta" data-email-link href="#">
+        <span class="button-label" data-email-label>Contact</span><span class="button-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+    <div class="mobile-nav-bar">
+      <a class="mobile-wordmark" href="#home" id="mobile-wordmark"><span class="mobile-wordmark-name"></span><span class="mobile-wordmark-suffix"></span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer">
+        <span class="menu-toggle-label">Menu</span><span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-hidden="true" inert>
+    <div class="drawer-topline"><span data-drawer-navigation>Navigation</span><span data-drawer-range>01 — 06</span></div>
+    <nav class="drawer-links" id="drawer-links" aria-label="Mobile navigation"></nav>
+    <a class="button button-primary drawer-email" data-email-link href="#">
+      <span class="button-label" data-email-label>Contact</span><span class="button-arrow" aria-hidden="true">→</span>
+    </a>
+    <p class="drawer-caption" data-drawer-caption></p>
+  </aside>
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+
+  <main id="main-content" tabindex="-1"></main>
+  <div class="copy-live-region" id="copy-live-region" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
